@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rack-a-Mole 🔨</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+        <img src="logo-left.png" class="mlsc">
+
+    <h1>Whack-a-Mole</h1>
+
+    <div class="stats">
+        <div>Score: <span id="score">0</span></div>
+        <div>Time: <span id="time">30</span>s</div>
+    </div>
+
+    <div class="combo" id="combo"></div>
+
+    <div class="controls">
+        <button onclick="startGame()">Restart</button>
+        <button onclick="togglePause()" id="pauseBtn">Pause</button>
+    </div>
+
+    <div class="game" id="game"></div>
+
+    <div class="leaderboard">
+        <h3> Leaderboard</h3>
+        <ol id="scores"></ol>
+    </div>
+
+    <div class="hammer" id="hammer"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
